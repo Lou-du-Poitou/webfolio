@@ -1,0 +1,14 @@
+/* Import bases */
+@import 'reset.css';
+@import 'index.css';
+
+/* Import modules */
+@import 'modules/progress.css';
+@import 'modules/header.css';
+@import 'modules/main.css';
+@import 'modules/hero.css';
+@import 'modules/buttons.css';
+@import 'modules/section.css';
+@import 'modules/cards.css';
+@import 'modules/carousel.css';
+@import 'modules/footer.css';

@@ -1,0 +1,113 @@
+.header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: var(--background-1);
+    border-bottom: var(--border);
+    padding: var(--space-md);
+    user-select: none;
+    z-index: 10;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: var(--max-page-width);
+    margin: 0 auto;
+}
+
+.header-left {
+    display: flex;
+    gap: var(--space-md);
+    align-items: inherit;
+}
+
+.header-title {
+    font-family: cursive;
+    font-size: 1.5rem;
+}
+
+.header-nav {
+    display: flex;
+    gap: var(--space-md);
+    border-left: var(--border);
+    padding-inline: var(--space-md);
+}
+
+.header-nav a {
+    position: relative;
+    font-size: 1rem;
+    color: var(--font-color-2);
+}
+
+.header-nav a:after {
+    content: '';
+    display: block;
+    position: absolute;
+    bottom: -30%;
+    width: 0;
+    height: 0.05em;
+    background: var(--background-contrast);
+    transition: width var(--hover-duration);
+    transform-origin: center;
+}
+
+.header-nav a:hover {
+    color: var(--font-color-1);
+}
+
+.header-nav a:hover::after {
+    width: 100%;
+}
+
+.header-right {
+    display: flex;
+    align-items: inherit;
+    gap: var(--space-md);
+}
+
+.header-action {
+    cursor: pointer;
+    transition: transform var(--active-duration);
+    padding: 0.1em;
+    border-radius: 0.2em;
+}
+
+.header-action:active {
+    transform: scale(1.2);
+}
+
+#toggle-menu {
+    display: none;
+}
+
+@media screen and (max-width: 46.875rem /*750px*/) {
+    .header-nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        left: -100%;
+        top: 100%;
+        background: var(--background-1);
+        border-left: none;
+        border-bottom: var(--border);
+        width: 100%;
+        padding-block: var(--space-md);
+        transition: left var(--slide-duration);
+    }
+
+    .header-nav.is-open { left: 0; }
+
+    #toggle-menu {
+        display: block;
+    }
+}
+
+@media print {
+    .header {
+        display: none;
+    }
+}

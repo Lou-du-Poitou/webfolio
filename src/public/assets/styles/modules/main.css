@@ -1,0 +1,10 @@
+.main {
+    padding: var(--space-lg) var(--space-md);
+}
+
+.main-container {
+    display: block;
+    max-width: var(--max-page-width);
+    margin: 0 auto;
+    overflow-wrap: anywhere;
+}

@@ -1,0 +1,144 @@
+/*
+Deux types de cartes
+
+1. Carte classique (.card)
+2. Carte retournable (.flipcard)
+*/
+
+.card,
+.flipcard {
+    --card-padding: 1.8em;
+    --card-border-radius: 1.5rem;
+    scroll-snap-type: x mandatory;
+}
+
+.card,
+.flipcard-front,
+.flipcard-back {
+    position: relative;
+    padding: var(--card-padding);
+    background: var(--background-1);
+    border: var(--border);
+    border-radius: var(--card-border-radius);
+    min-height: 12rem;
+}
+
+.flipcard {
+    display: grid;
+    border-radius: var(--card-border-radius);
+    cursor: pointer;
+}
+
+.card:hover,
+.flipcard-front:hover,
+.flipcard-back:hover {
+    box-shadow: var(--hover-shadow);
+    border: var(--hover-border);
+}
+
+.flipcard-front,
+.flipcard-back {
+    grid-area: 1 / 1;
+    backface-visibility: hidden;
+    transition:
+        transform var(--active-duration),
+        opacity var(--active-duration);
+}
+
+/* État initial front/back */
+.flipcard-front {
+    transform: rotateY(0deg);
+    opacity: 1;
+}
+
+.flipcard-back {
+    transform: rotateY(180deg);
+    opacity: 0;
+}
+
+/* État carte retournée front/back */
+.flipcard.is-flipped .flipcard-front {
+    transform: rotateY(180deg);
+    opacity: 0;
+}
+
+.flipcard.is-flipped .flipcard-back {
+    transform: rotateY(360deg);
+    opacity: 1;
+}
+
+/* Intérieur de la carte */
+.card-inner,
+.flipcard-inner {
+    display: block;
+    max-width: 43.75rem;
+}
+
+.card-header,
+.flipcard-header {
+    margin-bottom: var(--space-md);
+}
+
+.card-title,
+.flipcard-title {
+    font-size: clamp(1.8rem, 7vw, 2.2rem);
+}
+
+.card-subtitle,
+.flipcard-subtitle {
+    font-size: 1.1rem;
+    color: var(--font-color-2);
+}
+
+.card-partitle,
+.flipcard-partitle {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--font-color-1);
+}
+
+.card-text,
+.flipcard-text {
+    margin-block: 0.8em;
+    text-align: start;
+    white-space: pre-wrap;
+}
+
+.card-list,
+.flipcard-list {
+    margin-block: var(--space-md);
+    text-indent: var(--space-sm);
+    line-height: 1.35;
+}
+
+.card-list li::before,
+.flipcard-list li::before {
+    content: '\2013'' ';
+}
+
+.card-anchor {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    cursor: pointer;
+}
+
+.card:has(.card-anchor:hover) .card-title {
+    text-decoration: underline;
+}
+
+@media print {
+    .card,
+    .flipcard {
+        display: block;
+        padding: 0;
+        border: none;
+        background: transparent;
+        min-height: 0;
+    }
+
+    .flipcard-front,
+    .flipcard-back {
+        all: unset !important;
+    }
+}

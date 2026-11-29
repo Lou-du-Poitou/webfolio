@@ -1,0 +1,10 @@
+#progress {
+    position: fixed;
+    height: 0.2rem;
+    z-index: 100;
+    width: 0;
+    background: var(--accent);
+    top: 0;
+    left: 0;
+    transition: width 120ms linear;
+}

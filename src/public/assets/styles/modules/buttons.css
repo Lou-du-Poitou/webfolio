@@ -1,0 +1,42 @@
+/*
+Deux types de boutons
+
+1. Bouton plein (.button-solid)
+2. Bouton bordure (.button-regular)
+*/
+
+.button-solid,
+.button-regular {
+    display: inline-block;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0.8em 1em;
+    border-radius: 3em;
+    transition: filter var(--hover-duration);
+    user-select: none;
+}
+
+.button-solid {
+    background: var(--background-contrast);
+    color: var(--font-color-contrast);
+}
+
+body[data-theme="light"] .button-solid:hover { filter: brightness(195%); }
+body[data-theme="dark"] .button-solid:hover { filter: brightness(75%); }
+
+.button-regular {
+    background: var(--background-2);
+    border: var(--border);
+}
+
+body[data-theme="light"] .button-regular:hover { filter: brightness(85%); }
+body[data-theme="dark"] .button-regular:hover { filter: brightness(185%); }
+
+@media print {
+    .button-solid,
+    .button-regular {
+        color: var(--font-color-1);
+        border: var(--border);
+        background: transparent;
+    }
+}

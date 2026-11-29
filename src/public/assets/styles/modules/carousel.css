@@ -1,0 +1,71 @@
+.carousel {
+    display: block;
+    overflow-x: clip;
+    --subtracted-space: .13rem;
+    margin-inline: calc(-1 * var(--space-md) + var(--subtracted-space));
+    padding-inline: calc(var(--space-md) - var(--subtracted-space));
+}
+
+.carousel-inner {
+    --item-min-column: 20rem;
+    display: grid;
+    gap: var(--space-md);
+    grid-auto-rows: 1fr;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(var(--item-min-column), 1fr);
+    grid-template-columns: repeat(3, minmax(var(--item-min-column), 1fr));
+    transition: transform var(--slide-duration);
+}
+
+.carousel-buttons {
+    display: flex;
+    justify-content: space-around;
+    margin-top: var(--space-md);
+}
+
+.carousel-next,
+.carousel-prev {
+    font-size: 1.3rem;
+    border-radius: 50%;
+    padding: 0.5em;
+    background: var(--background-contrast);
+    color: var(--font-color-contrast);
+    cursor: pointer;
+    transition: transform var(--hover-duration);
+}
+
+.carousel-next:disabled,
+.carousel-prev:disabled {
+    opacity: 60%;
+    pointer-events: none;
+}
+
+.carousel-next:hover,
+.carousel-prev:hover {
+    transform: scale(1.1);
+}
+
+@media screen and (max-width: 46.875rem /*750px*/) {
+    .carousel-inner {
+        --item-min-column: 17.5rem;
+    }
+}
+
+@media print {
+    .carousel,
+    .carousel-inner {
+        all: unset;
+    }
+
+    .carousel-inner {
+        display: grid;
+        gap: var(--space-md);
+        grid-auto-rows: auto;
+        transform: none !important;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .carousel-buttons {
+        display: none;
+    }
+}

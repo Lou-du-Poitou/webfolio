@@ -1,0 +1,5 @@
+{
+    "path_source": "src/public",
+    "path_build": "dist",
+    "dir_assets": "assets"
+}
