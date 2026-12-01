@@ -13,7 +13,7 @@ function Carousel($element) {
     
     // Calculs des mesures
     const getItemsWidth = () => $inner?.firstElementChild?.clientWidth ?? 0;
-    const getItemsLength = () => $inner?.childElementCount;
+    const getItemsLength = () => $inner?.childElementCount ?? 0;
     const getInnerWidth = () => $inner?.clientWidth ?? 0;
     const getInnerGap = () => parseFloat(getComputedStyle($inner).gap);
     const getItemsVisible = () => Math.floor(
