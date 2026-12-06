@@ -36,7 +36,7 @@ require_once __DIR__ . '/../configs/contents.php';
                 </small>
 
                 <small class="footer-copyright">
-                    &copy; <?= date('Y') ?> Tous droit réservés
+                    &copy; <?= date('Y') ?> Tous droits réservés
                 </small>
             </div>
         </div>
