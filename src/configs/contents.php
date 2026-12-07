@@ -53,7 +53,7 @@ const EXPERIENCES = [
 */
     [
         "title" => "Créa Campus",
-        "duration" => "1 ans",
+        "duration" => "1 an",
         "text" => [
             "Inscription au concours étudiant entrepreneur Pépite.",
             "Concrétisation du projet Garoux Social."
@@ -171,7 +171,7 @@ const PROJETS = [
         "subtitle" => "projet L1 informatique",
         "text" => [
             "Application permettant de planifier et de référencer des événements.",
-            "Gestion avancé du SEO et de la sécurité du site."
+            "Gestion avancée du SEO et de la sécurité du site."
         ],
         "link" => "https://github.com/Lou-du-Poitou/grrevent",
         "tools" => [

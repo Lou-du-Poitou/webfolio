@@ -43,7 +43,7 @@ require_once __DIR__ . '/../elements/icons.php';
     >
         <div class="section-header">
             <h2 class="section-title">Mon parcours</h2>
-            <p class="section-description">Decouvrez ci-dessous mon parcours d'étude du Lycée jusqu'à aujourd'hui</p>
+            <p class="section-description">Découvrez ci-dessous mon parcours d'étude du Lycée jusqu'à aujourd'hui</p>
         </div>
 
         <div class="section-cards">
@@ -57,7 +57,7 @@ require_once __DIR__ . '/../elements/icons.php';
     >
         <div class="section-header">
             <h2 class="section-title">Mes expériences</h2>
-            <p class="section-description">Decouvrez ci-dessous mes différentes expériences professionnelles/sportives</p>
+            <p class="section-description">Découvrez ci-dessous mes différentes expériences professionnelles/sportives</p>
         </div>
 
         <div class="carousel" tabindex="0" data-item="carousel">
@@ -75,7 +75,7 @@ require_once __DIR__ . '/../elements/icons.php';
     >
         <div class="section-header">
             <h2 class="section-title">Mes projets</h2>
-            <p class="section-description">Decouvrez ci-dessous les différents projets que j'ai développé ou auxquels j'ai contribué</p>
+            <p class="section-description">Découvrez ci-dessous les différents projets que j'ai développé ou auxquels j'ai contribué</p>
         </div>
 
         <div class="carousel" tabindex="0" data-item="carousel">
